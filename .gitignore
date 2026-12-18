@@ -1,0 +1,32 @@
+# macOS system files
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+
+# Compiled app bundles & release artifacts
+*.app/
+dist/
+release/
+build/
+.build/
+tmp/
+*.zip
+*.dmg
+*.log
+
+# Personal configs & local test/debug screenshots
+config.json
+**/config.json
+*preview*.png
+*panel*.png
+*icon_preview*.png
+*test*.png
+*zoom*.png
+*/huong-dan.txt
+
+# Keep official scene wallpapers
+!*/nen.png
+!*/nen.jpg
+!*/nen.jpeg
+!*/nen.heic
